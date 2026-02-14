@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<head>
+    <title>Simple Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="">
+        <h1>Pyment Form</h1>
+        <h2>Contact Information</h2>
+        <p>Name:<input type="text" name="name" required></p>
+        <fieldset>
+            <legend>Gender</legend>
+            <p>
+              Male<input type="radio" name="Gender" id="Male" required>
+              Female<input type="radio" name="Gender" id="Female" required>
+         </p>       
+        </fieldset>
+        Address:<textarea name="Address" id="Address" cols="20" rows="2"></textarea></p>
+        <p>Email:<input type="email" name="Email" id="Email"></p>
+        <p>Pincode:<input type="number" name="Pincode"id="Pincode" required></p>
+        <h4>Payment Information</h4>
+        <p>Card type:
+            <select name="Card_Type"id="Card_Type">
+                <option value="">--Select a Card Type--</option>
+                <option value="Visa">Visa</option>
+                <option value="Rupay">Rupay</option>
+                <option value="Master Card">Master Card</option>
+                <option value="Phone Pay">Phone Pay</option>
+                <option value="Google Pay">Google Pay</option>
+                <option value="Other">Other </option>
+            </select>
+        </p>
+        <p>
+            Card number<input type="number"name="card_Number" id="card_Number">
+        </p>
+        <p>
+            Expiration Data:<input type="date" name="exp_data" id="exp_data">
+        </p>
+        <p>cvv <input type="password" name="cvv" id="cvv"></p>
+        <input type="submit" value="Pay Now">
+    </form>
+    <nav>
+        <a href="a">HOME</a>
+        <a href="a">Payment reviews</a>
+        <a href="a">Histry</a>
+        <a href="a">about us</a>
+    </nav>
+</body>
